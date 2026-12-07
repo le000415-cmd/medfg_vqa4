@@ -1,0 +1,31 @@
+skip v4compile seed 8 (exists)
+train ng_ep8 seed 8
+skip v4compile seed 9 (exists)
+train ng_ep8 seed 9
+skip v4compile seed 10 (exists)
+train ng_ep8 seed 10
+skip v4compile seed 11 (exists)
+train ng_ep8 seed 11
+skip v4compile seed 12 (exists)
+train ng_ep8 seed 12
+skip v4compile seed 13 (exists)
+train ng_ep8 seed 13
+skip v4compile seed 14 (exists)
+train ng_ep8 seed 14
+skip v4compile seed 15 (exists)
+train ng_ep8 seed 15
+scoring 16 checkpoints on vqarad (data/vqarad/test_mc.jsonl), fully fp32
+8 checkpoints to score (8 already done) -> eval_likelihood_fp32full.json
+16 checkpoints to score (0 already done) -> eval_likelihood_fp32full_blank.json
+
+## Test set: vqarad
+
+| config | n | mean ± sd | closed | open | blank-image acc | grounding gap (real − blank) | per seed |
+|---|---|---|---|---|---|---|---|
+| v4compile | 8 | 0.6292 ± 0.0124 | 0.569 | 0.705 | 0.6025 | +0.0266 | 0.627, 0.639, 0.623, 0.610, 0.616, 0.647, 0.636, 0.634 |
+| ng_ep8 | 8 | 0.6674 ± 0.0181 | 0.647 | 0.693 | 0.5765 | +0.0909 | 0.639, 0.676, 0.667, 0.645, 0.663, 0.683, 0.674, 0.692 |
+
+**ng_ep8 − v4compile [vqarad], paired by seed (n=8):** mean +0.0382, 95% CI [+0.0272, +0.0493], 0/8 seeds lower → HIGHER than v4compile
+per-seed diffs: +0.011, +0.038, +0.044, +0.035, +0.047, +0.035, +0.038, +0.058
+
+(1 question = 0.0022 accuracy on VQA-RAD. A difference counts as real only if the CI excludes 0. With several comparisons, treat a CI that only just excludes 0 as 'promising, confirm with new seeds'.)

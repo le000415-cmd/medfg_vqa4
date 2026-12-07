@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.6407982261640798,
+  "n": 451,
+  "groups": {
+    "closed": 0.5816733067729084,
+    "open": 0.715
+  },
+  "eval_seconds": 8.60264277458191,
+  "mode": "likelihood",
+  "fp32": true,
+  "ckpt": "runs/seeds/v2_s1/last.pt"
+}

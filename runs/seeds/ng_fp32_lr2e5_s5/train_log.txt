@@ -1,0 +1,12 @@
+ep 0 step 20/224 loss 1.6918 lm 1.6918 div 0.0000 alpha 0.097 | 3.194s/step 5 samp/s 514 tok/s data-wait 0% peak 13.2GiB
+ep 0 step 40/224 loss 3.3812 lm 3.3812 div 0.0000 alpha 0.091 | 0.057s/step 280 samp/s 28799 tok/s data-wait 0% peak 13.2GiB
+ep 0 step 60/224 loss 1.7408 lm 1.7408 div 0.0000 alpha 0.088 | 0.057s/step 279 samp/s 28717 tok/s data-wait 0% peak 14.0GiB
+ep 0 step 80/224 loss 2.0276 lm 2.0276 div 0.0000 alpha 0.082 | 0.056s/step 287 samp/s 29488 tok/s data-wait 0% peak 14.0GiB
+ep 0 step 100/224 loss 2.3275 lm 2.3275 div 0.0000 alpha 0.078 | 0.054s/step 295 samp/s 30252 tok/s data-wait 0% peak 14.0GiB
+ep 1 step 120/224 loss 1.4459 lm 1.4459 div 0.0000 alpha 0.073 | 0.054s/step 295 samp/s 30250 tok/s data-wait 1% peak 14.0GiB
+ep 1 step 140/224 loss 0.9648 lm 0.9648 div 0.0000 alpha 0.072 | 0.055s/step 291 samp/s 29870 tok/s data-wait 0% peak 14.0GiB
+ep 1 step 160/224 loss 1.0101 lm 1.0101 div 0.0000 alpha 0.071 | 0.054s/step 294 samp/s 30141 tok/s data-wait 0% peak 14.0GiB
+ep 1 step 180/224 loss 1.5160 lm 1.5160 div 0.0000 alpha 0.072 | 0.055s/step 292 samp/s 30019 tok/s data-wait 0% peak 14.0GiB
+ep 1 step 200/224 loss 1.6211 lm 1.6211 div 0.0000 alpha 0.072 | 0.055s/step 292 samp/s 30056 tok/s data-wait 0% peak 14.0GiB
+ep 1 step 220/224 loss 1.2172 lm 1.2172 div 0.0000 alpha 0.072 | 0.055s/step 293 samp/s 30211 tok/s data-wait 1% peak 14.0GiB
+[done] 224 steps in 77s (logged train windows 75s) | best acc -1.0000 | peak mem 14.0GiB

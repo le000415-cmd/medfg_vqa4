@@ -1,0 +1,43 @@
+skip nogaca seed 0 (exists)
+train ng_ep4 seed 0
+train ng_ep8 seed 0
+skip nogaca seed 1 (exists)
+train ng_ep4 seed 1
+train ng_ep8 seed 1
+skip nogaca seed 2 (exists)
+train ng_ep4 seed 2
+train ng_ep8 seed 2
+skip nogaca seed 3 (exists)
+train ng_ep4 seed 3
+train ng_ep8 seed 3
+skip nogaca seed 4 (exists)
+train ng_ep4 seed 4
+train ng_ep8 seed 4
+skip nogaca seed 5 (exists)
+train ng_ep4 seed 5
+train ng_ep8 seed 5
+skip nogaca seed 6 (exists)
+train ng_ep4 seed 6
+train ng_ep8 seed 6
+skip nogaca seed 7 (exists)
+train ng_ep4 seed 7
+train ng_ep8 seed 7
+scoring 24 checkpoints on vqarad (data/vqarad/test_mc.jsonl), fully fp32
+16 checkpoints to score (8 already done) -> eval_likelihood_fp32full.json
+16 checkpoints to score (8 already done) -> eval_likelihood_fp32full_blank.json
+
+## Test set: vqarad
+
+| config | n | mean ± sd | closed | open | blank-image acc | grounding gap (real − blank) | per seed |
+|---|---|---|---|---|---|---|---|
+| nogaca | 8 | 0.6441 ± 0.0108 | 0.589 | 0.714 | 0.5987 | +0.0455 | 0.634, 0.643, 0.645, 0.656, 0.654, 0.654, 0.641, 0.625 |
+| ng_ep4 | 8 | 0.6566 ± 0.0078 | 0.616 | 0.708 | 0.5904 | +0.0662 | 0.667, 0.652, 0.650, 0.661, 0.656, 0.652, 0.667, 0.647 |
+| ng_ep8 | 8 | 0.6608 ± 0.0112 | 0.645 | 0.681 | 0.5779 | +0.0829 | 0.641, 0.661, 0.663, 0.656, 0.678, 0.672, 0.656, 0.659 |
+
+**ng_ep4 − nogaca [vqarad], paired by seed (n=8):** mean +0.0125, 95% CI [+0.0016, +0.0233], 1/8 seeds lower → HIGHER than nogaca
+per-seed diffs: +0.033, +0.009, +0.004, +0.004, +0.002, -0.002, +0.027, +0.022
+
+**ng_ep8 − nogaca [vqarad], paired by seed (n=8):** mean +0.0166, 95% CI [+0.0082, +0.0251], 0/8 seeds lower → HIGHER than nogaca
+per-seed diffs: +0.007, +0.018, +0.018, +0.000, +0.024, +0.018, +0.016, +0.033
+
+(1 question = 0.0022 accuracy on VQA-RAD. A difference counts as real only if the CI excludes 0. With several comparisons, treat a CI that only just excludes 0 as 'promising, confirm with new seeds'.)

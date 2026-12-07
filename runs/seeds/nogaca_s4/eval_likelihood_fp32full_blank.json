@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.6075388026607539,
+  "n": 451,
+  "groups": {
+    "closed": 0.5298804780876494,
+    "open": 0.705
+  },
+  "eval_seconds": 10.929066896438599,
+  "mode": "likelihood",
+  "fp32": true,
+  "image_mode": "blank",
+  "ckpt": "runs/seeds/nogaca_s4/last.pt",
+  "llm_dtype_scored": "torch.float32"
+}

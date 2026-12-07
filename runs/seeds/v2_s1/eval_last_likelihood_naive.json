@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.6430155210643016,
+  "n": 451,
+  "groups": {
+    "closed": 0.5896414342629482,
+    "open": 0.71
+  },
+  "eval_seconds": 16.037230014801025,
+  "mode": "likelihood_naive"
+}

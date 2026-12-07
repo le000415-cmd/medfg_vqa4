@@ -1,0 +1,282 @@
+{
+  "per_ckpt": [
+    {
+      "ckpt": "runs/seeds/v4compile_s0/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.08069844543933868,
+        "rel_change_out": 0.315408855676651,
+        "rel_change_low": 0.2996808886528015,
+        "retrieval_entropy": 0.9999510049819946,
+        "top1_weight": 0.12824250757694244,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.055595941841602325,
+        "topk_cos_spread": 0.040547385811805725,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0002527075121179223,
+        "temperature": 1.0,
+        "topk": 8,
+        "memory_size": 64
+      },
+      "gaca": {
+        "rel_change_xattn": 0.354521781206131,
+        "gate_mean": 0.4182015061378479,
+        "gate_std": 0.4932402968406677,
+        "rel_change_graph": 1.128198266029358
+      }
+    },
+    {
+      "ckpt": "runs/seeds/v4compile_s1/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.08252153545618057,
+        "rel_change_out": 0.3126809597015381,
+        "rel_change_low": 0.29968956112861633,
+        "retrieval_entropy": 0.9999554753303528,
+        "top1_weight": 0.12808267772197723,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.053727105259895325,
+        "topk_cos_spread": 0.038814738392829895,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0002951732894871384,
+        "temperature": 1.0,
+        "topk": 8,
+        "memory_size": 64
+      },
+      "gaca": {
+        "rel_change_xattn": 0.3455238342285156,
+        "gate_mean": 0.4951755702495575,
+        "gate_std": 0.49988818168640137,
+        "rel_change_graph": 1.446637749671936
+      }
+    },
+    {
+      "ckpt": "runs/seeds/v4compile_s2/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.0863775908946991,
+        "rel_change_out": 0.352539986371994,
+        "rel_change_low": 0.29972976446151733,
+        "retrieval_entropy": 0.9999499917030334,
+        "top1_weight": 0.12829528748989105,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.051462214440107346,
+        "topk_cos_spread": 0.041016582399606705,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0002510702470317483,
+        "temperature": 1.0,
+        "topk": 8,
+        "memory_size": 64
+      },
+      "gaca": {
+        "rel_change_xattn": 0.2212020307779312,
+        "gate_mean": 0.4440590441226959,
+        "gate_std": 0.49639788269996643,
+        "rel_change_graph": 1.089003086090088
+      }
+    },
+    {
+      "ckpt": "runs/seeds/v4compile_s3/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.08834835141897202,
+        "rel_change_out": 0.3720959722995758,
+        "rel_change_low": 0.2997168004512787,
+        "retrieval_entropy": 0.9999422430992126,
+        "top1_weight": 0.1285395324230194,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.05459793657064438,
+        "topk_cos_spread": 0.043995849788188934,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.00037880527088418603,
+        "temperature": 1.0,
+        "topk": 8,
+        "memory_size": 64
+      },
+      "gaca": {
+        "rel_change_xattn": 0.30782997608184814,
+        "gate_mean": 0.4627748429775238,
+        "gate_std": 0.49787747859954834,
+        "rel_change_graph": 1.0660731792449951
+      }
+    },
+    {
+      "ckpt": "runs/seeds/v4compile_s4/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.08182386308908463,
+        "rel_change_out": 0.34108614921569824,
+        "rel_change_low": 0.29978126287460327,
+        "retrieval_entropy": 0.999958872795105,
+        "top1_weight": 0.12791886925697327,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.04376133158802986,
+        "topk_cos_spread": 0.037048205733299255,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0003017620474565774,
+        "temperature": 1.0,
+        "topk": 8,
+        "memory_size": 64
+      },
+      "gaca": {
+        "rel_change_xattn": 0.3796338438987732,
+        "gate_mean": 0.4253118634223938,
+        "gate_std": 0.4943317174911499,
+        "rel_change_graph": 0.9282822012901306
+      }
+    },
+    {
+      "ckpt": "runs/seeds/v4compile_s5/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.0861198902130127,
+        "rel_change_out": 0.36880481243133545,
+        "rel_change_low": 0.29973313212394714,
+        "retrieval_entropy": 0.9999547600746155,
+        "top1_weight": 0.12809403240680695,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.049780167639255524,
+        "topk_cos_spread": 0.03909463435411453,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0002871893811970949,
+        "temperature": 1.0,
+        "topk": 8,
+        "memory_size": 64
+      },
+      "gaca": {
+        "rel_change_xattn": 0.23314718902111053,
+        "gate_mean": 0.4639582633972168,
+        "gate_std": 0.4984276294708252,
+        "rel_change_graph": 1.4230722188949585
+      }
+    },
+    {
+      "ckpt": "runs/seeds/v4compile_s6/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.08973866701126099,
+        "rel_change_out": 0.36850717663764954,
+        "rel_change_low": 0.29969415068626404,
+        "retrieval_entropy": 0.9999492764472961,
+        "top1_weight": 0.12827007472515106,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.05437459051609039,
+        "topk_cos_spread": 0.0412508063018322,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0003410596400499344,
+        "temperature": 1.0,
+        "topk": 8,
+        "memory_size": 64
+      },
+      "gaca": {
+        "rel_change_xattn": 0.5484779477119446,
+        "gate_mean": 0.4297812283039093,
+        "gate_std": 0.4949174225330353,
+        "rel_change_graph": 0.7116606831550598
+      }
+    },
+    {
+      "ckpt": "runs/seeds/v4compile_s7/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.08910325169563293,
+        "rel_change_out": 0.33321595191955566,
+        "rel_change_low": 0.2997412383556366,
+        "retrieval_entropy": 0.9999573230743408,
+        "top1_weight": 0.12798704206943512,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.048146262764930725,
+        "topk_cos_spread": 0.037758708000183105,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.00033087882911786437,
+        "temperature": 1.0,
+        "topk": 8,
+        "memory_size": 64
+      },
+      "gaca": {
+        "rel_change_xattn": 0.41154471039772034,
+        "gate_mean": 0.4730399549007416,
+        "gate_std": 0.49908652901649475,
+        "rel_change_graph": 1.1764541864395142
+      }
+    }
+  ],
+  "summary": {
+    "n_ckpts": 8,
+    "llm_dtypes": [
+      "torch.bfloat16"
+    ],
+    "fmf": {
+      "alpha": [
+        0.0855914494022727,
+        0.003270904159311773
+      ],
+      "rel_change_out": [
+        0.3455424830317497,
+        0.022311105587517793
+      ],
+      "rel_change_low": [
+        0.2997208498418331,
+        3.0823841416164946e-05
+      ],
+      "retrieval_entropy": [
+        0.9999523684382439,
+        5.0226805823983345e-06
+      ],
+      "top1_weight": [
+        0.12817875295877457,
+        0.0001860265645411363
+      ],
+      "uniform_weight": [
+        0.125,
+        0.0
+      ],
+      "top1_cos": [
+        0.051430693827569485,
+        0.0037691608085387166
+      ],
+      "topk_cos_spread": [
+        0.039940863847732544,
+        0.0020855885713672263
+      ],
+      "memory_used": [
+        1.0,
+        0.0
+      ],
+      "memory_offdiag_cos": [
+        0.00030483077716780826,
+        4.105513003698257e-05
+      ],
+      "temperature": [
+        1.0,
+        0.0
+      ],
+      "topk": [
+        8,
+        0.0
+      ],
+      "memory_size": [
+        64,
+        0.0
+      ]
+    },
+    "gaca": {
+      "rel_change_xattn": [
+        0.3502351641654968,
+        0.09754566826912929
+      ],
+      "gate_mean": [
+        0.4515377841889858,
+        0.024938737796054346
+      ],
+      "gate_std": [
+        0.4967708922922611,
+        0.00226489906500398
+      ],
+      "rel_change_graph": [
+        1.121172696352005,
+        0.22615091672029955
+      ]
+    }
+  }
+}

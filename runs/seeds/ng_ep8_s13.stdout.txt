@@ -1,0 +1,81 @@
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 7801.70it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip2-so400m-patch14-384
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...26}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 8474.99it/s]
+params total 802.7M | trainable 374.5M | image tokens 81
+[cache] 1793 unique images -> 2.80 GiB on cuda in 11.2s
+[dtype] llm params torch.bfloat16 | vision torch.float32
+[speed] cache_vision=True vision_bf16=False splice=scatter compile=True hub_kernels=0
+ep 0 step 20/896 loss 3.0766 lm 3.0766 div 0.0000 alpha 0.099 | 2.705s/step 6 samp/s 608 tok/s data-wait 0% peak 10.4GiB
+ep 0 step 40/896 loss 3.0319 lm 3.0319 div 0.0000 alpha 0.094 | 0.056s/step 286 samp/s 29370 tok/s data-wait 0% peak 10.4GiB
+ep 0 step 60/896 loss 1.9358 lm 1.9358 div 0.0000 alpha 0.085 | 0.055s/step 293 samp/s 30053 tok/s data-wait 0% peak 10.4GiB
+ep 0 step 80/896 loss 1.4259 lm 1.4259 div 0.0000 alpha 0.072 | 0.054s/step 296 samp/s 30530 tok/s data-wait 0% peak 10.4GiB
+ep 0 step 100/896 loss 2.7692 lm 2.7692 div 0.0000 alpha 0.062 | 0.055s/step 292 samp/s 30137 tok/s data-wait 0% peak 11.2GiB
+ep 1 step 120/896 loss 1.7690 lm 1.7690 div 0.0000 alpha 0.054 | 0.054s/step 294 samp/s 30146 tok/s data-wait 1% peak 11.2GiB
+ep 1 step 140/896 loss 1.6599 lm 1.6599 div 0.0000 alpha 0.045 | 0.055s/step 292 samp/s 29990 tok/s data-wait 0% peak 11.2GiB
+ep 1 step 160/896 loss 1.7890 lm 1.7890 div 0.0000 alpha 0.049 | 0.056s/step 288 samp/s 29577 tok/s data-wait 0% peak 11.2GiB
+ep 1 step 180/896 loss 2.4835 lm 2.4835 div 0.0000 alpha 0.041 | 0.055s/step 289 samp/s 29800 tok/s data-wait 0% peak 11.2GiB
+ep 1 step 200/896 loss 1.7147 lm 1.7147 div 0.0000 alpha 0.038 | 0.055s/step 293 samp/s 30098 tok/s data-wait 0% peak 11.2GiB
+ep 1 step 220/896 loss 1.2778 lm 1.2778 div 0.0000 alpha 0.036 | 0.054s/step 294 samp/s 30219 tok/s data-wait 0% peak 11.2GiB
+ep 2 step 240/896 loss 1.0888 lm 1.0888 div 0.0000 alpha 0.039 | 0.055s/step 292 samp/s 29970 tok/s data-wait 2% peak 11.2GiB
+ep 2 step 260/896 loss 1.2062 lm 1.2062 div 0.0000 alpha 0.034 | 0.056s/step 286 samp/s 29499 tok/s data-wait 0% peak 11.2GiB
+ep 2 step 280/896 loss 1.2591 lm 1.2591 div 0.0000 alpha 0.030 | 0.133s/step 120 samp/s 12343 tok/s data-wait 0% peak 11.2GiB
+ep 2 step 300/896 loss 0.6556 lm 0.6556 div 0.0000 alpha 0.033 | 0.055s/step 293 samp/s 30159 tok/s data-wait 0% peak 11.2GiB
+ep 2 step 320/896 loss 0.6396 lm 0.6396 div 0.0000 alpha 0.028 | 0.055s/step 290 samp/s 29839 tok/s data-wait 0% peak 11.2GiB
+ep 3 step 340/896 loss 1.0058 lm 1.0058 div 0.0000 alpha 0.034 | 0.055s/step 290 samp/s 29743 tok/s data-wait 1% peak 11.2GiB
+ep 3 step 360/896 loss 0.8726 lm 0.8726 div 0.0000 alpha 0.029 | 0.056s/step 288 samp/s 29656 tok/s data-wait 0% peak 11.2GiB
+ep 3 step 380/896 loss 0.8169 lm 0.8169 div 0.0000 alpha 0.030 | 0.055s/step 291 samp/s 30022 tok/s data-wait 0% peak 11.2GiB
+ep 3 step 400/896 loss 1.2176 lm 1.2176 div 0.0000 alpha 0.029 | 0.055s/step 292 samp/s 29995 tok/s data-wait 0% peak 11.2GiB
+ep 3 step 420/896 loss 0.7161 lm 0.7161 div 0.0000 alpha 0.030 | 0.055s/step 290 samp/s 29702 tok/s data-wait 0% peak 11.2GiB
+ep 3 step 440/896 loss 1.4681 lm 1.4681 div 0.0000 alpha 0.031 | 0.055s/step 291 samp/s 29836 tok/s data-wait 0% peak 11.2GiB
+ep 4 step 460/896 loss 0.2847 lm 0.2847 div 0.0000 alpha 0.032 | 0.055s/step 289 samp/s 29734 tok/s data-wait 1% peak 11.2GiB
+ep 4 step 480/896 loss 0.1911 lm 0.1911 div 0.0000 alpha 0.030 | 0.056s/step 288 samp/s 29679 tok/s data-wait 0% peak 11.2GiB
+ep 4 step 500/896 loss 0.3423 lm 0.3423 div 0.0000 alpha 0.030 | 0.055s/step 289 samp/s 29757 tok/s data-wait 0% peak 11.2GiB
+ep 4 step 520/896 loss 0.9510 lm 0.9510 div 0.0000 alpha 0.029 | 0.055s/step 291 samp/s 29949 tok/s data-wait 0% peak 11.2GiB
+ep 4 step 540/896 loss 0.6588 lm 0.6588 div 0.0000 alpha 0.030 | 0.055s/step 291 samp/s 29808 tok/s data-wait 0% peak 11.2GiB
+ep 4 step 560/896 loss 0.2361 lm 0.2361 div 0.0000 alpha 0.030 | 0.056s/step 286 samp/s 29334 tok/s data-wait 0% peak 11.2GiB
+ep 5 step 580/896 loss 0.0972 lm 0.0972 div 0.0000 alpha 0.030 | 0.057s/step 283 samp/s 29066 tok/s data-wait 1% peak 11.2GiB
+ep 5 step 600/896 loss 0.2146 lm 0.2146 div 0.0000 alpha 0.030 | 0.056s/step 287 samp/s 29451 tok/s data-wait 0% peak 11.2GiB
+ep 5 step 620/896 loss 0.3629 lm 0.3629 div 0.0000 alpha 0.032 | 0.056s/step 286 samp/s 29360 tok/s data-wait 0% peak 11.2GiB
+ep 5 step 640/896 loss 0.0758 lm 0.0758 div 0.0000 alpha 0.030 | 0.056s/step 287 samp/s 29489 tok/s data-wait 0% peak 11.2GiB
+ep 5 step 660/896 loss 0.1415 lm 0.1415 div 0.0000 alpha 0.031 | 0.056s/step 287 samp/s 29601 tok/s data-wait 0% peak 11.2GiB
+ep 6 step 680/896 loss 0.0351 lm 0.0351 div 0.0000 alpha 0.030 | 0.056s/step 286 samp/s 29416 tok/s data-wait 1% peak 11.2GiB
+ep 6 step 700/896 loss 0.0079 lm 0.0079 div 0.0000 alpha 0.031 | 0.056s/step 286 samp/s 29293 tok/s data-wait 0% peak 11.2GiB
+ep 6 step 720/896 loss 0.3590 lm 0.3590 div 0.0000 alpha 0.031 | 0.056s/step 285 samp/s 29283 tok/s data-wait 0% peak 11.2GiB
+ep 6 step 740/896 loss 0.0480 lm 0.0480 div 0.0000 alpha 0.031 | 0.056s/step 285 samp/s 29464 tok/s data-wait 0% peak 11.2GiB
+ep 6 step 760/896 loss 0.3259 lm 0.3259 div 0.0000 alpha 0.031 | 0.056s/step 286 samp/s 29382 tok/s data-wait 0% peak 11.2GiB
+ep 6 step 780/896 loss 0.4420 lm 0.4420 div 0.0000 alpha 0.031 | 0.057s/step 283 samp/s 29138 tok/s data-wait 0% peak 11.2GiB
+ep 7 step 800/896 loss 0.0366 lm 0.0366 div 0.0000 alpha 0.032 | 0.056s/step 286 samp/s 29363 tok/s data-wait 1% peak 11.2GiB
+ep 7 step 820/896 loss 0.2379 lm 0.2379 div 0.0000 alpha 0.032 | 0.056s/step 286 samp/s 29372 tok/s data-wait 0% peak 11.2GiB
+ep 7 step 840/896 loss 0.0204 lm 0.0204 div 0.0000 alpha 0.032 | 0.056s/step 286 samp/s 29390 tok/s data-wait 0% peak 11.2GiB
+ep 7 step 860/896 loss 0.3027 lm 0.3027 div 0.0000 alpha 0.032 | 0.068s/step 236 samp/s 24189 tok/s data-wait 0% peak 11.2GiB
+ep 7 step 880/896 loss 0.3333 lm 0.3333 div 0.0000 alpha 0.032 | 0.056s/step 284 samp/s 29288 tok/s data-wait 0% peak 11.2GiB
+[done] 896 steps in 105s (logged train windows 104s) | best acc -1.0000 | peak mem 11.2GiB

@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.647450110864745,
+  "n": 451,
+  "groups": {
+    "closed": 0.5896414342629482,
+    "open": 0.72
+  },
+  "eval_seconds": 13.925328969955444,
+  "mode": "likelihood",
+  "fp32": true,
+  "image_mode": "real",
+  "ckpt": "runs/seeds/gaca_xonly_s6/last.pt",
+  "llm_dtype_scored": "torch.float32"
+}

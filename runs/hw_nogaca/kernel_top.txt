@@ -1,0 +1,31 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                prefill         0.00%       0.000us         0.00%       0.000us       0.000us     101.377ms       200.90%     101.377ms      33.792ms             3  
+                                            decode_step         0.00%       0.000us         0.00%       0.000us       0.000us      95.276ms       188.81%      95.276ms      31.759ms             3  
+                                                 vision         0.00%       0.000us         0.00%       0.000us       0.000us      68.102ms       134.96%      68.102ms      22.701ms             3  
+                                            aten::addmm         3.74%      10.329ms         4.57%      12.603ms      25.005us      14.931ms        29.59%      14.931ms      29.626us           504  
+                                               aten::mm         7.64%      21.078ms        11.29%      31.162ms      22.880us      10.920ms        21.64%      10.928ms       8.024us          1362  
+                                            aten::copy_         3.66%      10.104ms         7.53%      20.791ms       7.939us       8.614ms        17.07%       8.614ms       3.289us          2619  
+void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_...         0.00%       0.000us         0.00%       0.000us       0.000us       7.239ms        14.35%       7.239ms      22.138us           327  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       5.903ms        11.70%       5.903ms       3.312us          1782  
+void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_...         0.00%       0.000us         0.00%       0.000us       0.000us       5.138ms        10.18%       5.138ms      10.573us           486  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       3.887ms         7.70%       3.887ms      47.988us            81  
+                         aten::_flash_attention_forward         1.12%       3.102ms         3.79%      10.451ms      38.283us       3.821ms         7.57%       3.821ms      13.996us           273  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       3.639ms         7.21%       3.639ms      44.930us            81  
+                                              aten::add         3.37%       9.297ms         5.35%      14.753ms      11.001us       3.109ms         6.16%       3.109ms       2.318us          1341  
+                                                    fmf         0.00%       0.000us         0.00%       0.000us       0.000us       3.070ms         6.08%       3.070ms       1.023ms             3  
+                                              aten::mul         4.14%      11.415ms         6.59%      18.199ms      10.265us       3.021ms         5.99%       3.021ms       1.704us          1773  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us       2.303ms         4.56%       2.303ms       7.756us           297  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us       2.277ms         4.51%       2.277ms      28.113us            81  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.813ms         3.59%       1.813ms       1.883us           963  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us       1.812ms         3.59%       1.812ms       4.647us           390  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.560ms         3.09%       1.560ms       9.287us           168  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.559ms         3.09%       1.559ms       9.282us           168  
+                                              aten::cat         1.99%       5.500ms         3.19%       8.807ms      11.204us       1.464ms         2.90%       1.464ms       1.863us           786  
+void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_...         0.00%       0.000us         0.00%       0.000us       0.000us       1.436ms         2.85%       1.436ms       7.478us           192  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.151ms         2.28%       1.151ms       1.999us           576  
+                                             aten::mean         1.24%       3.435ms         1.77%       4.884ms      12.429us       1.041ms         2.06%       1.041ms       2.648us           393  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 275.991ms
+Self CUDA time total: 50.462ms

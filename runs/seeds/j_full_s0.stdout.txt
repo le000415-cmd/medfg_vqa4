@@ -1,0 +1,171 @@
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 8649.52it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip2-so400m-patch14-384
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...26}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc1.bias              | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 7337.79it/s]
+params total 809.2M | trainable 380.9M | image tokens 81
+[cache] 4392 unique images -> 6.87 GiB on cuda in 38.3s
+[dtype] llm params torch.bfloat16 | vision torch.float32
+[speed] cache_vision=True vision_bf16=False splice=scatter compile=True hub_kernels=0
+ep 0 step 20/2680 loss 5.2239 lm 5.2239 div 0.0000 alpha 0.101 | 2.623s/step 6 samp/s 628 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 40/2680 loss 1.8553 lm 1.8553 div 0.0000 alpha 0.100 | 0.057s/step 280 samp/s 28824 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 60/2680 loss 2.9038 lm 2.9038 div 0.0000 alpha 0.103 | 0.057s/step 280 samp/s 28848 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 80/2680 loss 1.4715 lm 1.4715 div 0.0000 alpha 0.101 | 0.058s/step 278 samp/s 28739 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 100/2680 loss 2.9779 lm 2.9778 div 0.0000 alpha 0.097 | 0.056s/step 283 samp/s 29361 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 120/2680 loss 2.1708 lm 2.1708 div 0.0000 alpha 0.085 | 0.056s/step 284 samp/s 29321 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 140/2680 loss 2.9047 lm 2.9047 div 0.0000 alpha 0.076 | 0.056s/step 283 samp/s 29074 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 160/2680 loss 3.3428 lm 3.3428 div 0.0000 alpha 0.064 | 0.056s/step 287 samp/s 29700 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 180/2680 loss 1.3340 lm 1.3340 div 0.0000 alpha 0.060 | 0.056s/step 287 samp/s 29623 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 200/2680 loss 2.6880 lm 2.6880 div 0.0000 alpha 0.055 | 0.057s/step 280 samp/s 28894 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 220/2680 loss 2.8578 lm 2.8578 div 0.0000 alpha 0.050 | 0.056s/step 287 samp/s 29662 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 240/2680 loss 1.5555 lm 1.5555 div 0.0000 alpha 0.047 | 0.056s/step 287 samp/s 29643 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 260/2680 loss 1.4727 lm 1.4727 div 0.0000 alpha 0.042 | 0.056s/step 287 samp/s 29585 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 280/2680 loss 2.4908 lm 2.4908 div 0.0000 alpha 0.042 | 0.134s/step 120 samp/s 12359 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 300/2680 loss 1.9168 lm 1.9168 div 0.0000 alpha 0.034 | 0.056s/step 284 samp/s 29528 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 320/2680 loss 2.4324 lm 2.4324 div 0.0000 alpha 0.035 | 0.056s/step 283 samp/s 29319 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 340/2680 loss 1.3344 lm 1.3344 div 0.0000 alpha 0.035 | 0.056s/step 285 samp/s 29357 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 360/2680 loss 2.9193 lm 2.9193 div 0.0000 alpha 0.036 | 0.057s/step 280 samp/s 28762 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 380/2680 loss 1.3144 lm 1.3144 div 0.0000 alpha 0.035 | 0.056s/step 286 samp/s 29554 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 400/2680 loss 3.4529 lm 3.4529 div 0.0000 alpha 0.034 | 0.057s/step 281 samp/s 28937 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 420/2680 loss 3.3438 lm 3.3438 div 0.0000 alpha 0.031 | 0.057s/step 281 samp/s 28995 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 440/2680 loss 1.5900 lm 1.5900 div 0.0000 alpha 0.032 | 0.057s/step 283 samp/s 29022 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 460/2680 loss 2.0208 lm 2.0208 div 0.0000 alpha 0.029 | 0.056s/step 287 samp/s 29570 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 480/2680 loss 1.0218 lm 1.0218 div 0.0000 alpha 0.027 | 0.056s/step 284 samp/s 29162 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 500/2680 loss 2.0215 lm 2.0215 div 0.0000 alpha 0.026 | 0.057s/step 278 samp/s 28563 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 520/2680 loss 2.6180 lm 2.6180 div 0.0000 alpha 0.029 | 0.056s/step 285 samp/s 29415 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 540/2680 loss 1.9713 lm 1.9713 div 0.0000 alpha 0.027 | 0.057s/step 283 samp/s 29061 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 560/2680 loss 2.0566 lm 2.0566 div 0.0000 alpha 0.028 | 0.056s/step 286 samp/s 29520 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 580/2680 loss 1.1471 lm 1.1471 div 0.0000 alpha 0.025 | 0.057s/step 280 samp/s 28915 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 600/2680 loss 2.9575 lm 2.9575 div 0.0000 alpha 0.027 | 0.058s/step 278 samp/s 28778 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 620/2680 loss 2.6126 lm 2.6126 div 0.0000 alpha 0.026 | 0.057s/step 279 samp/s 28767 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 640/2680 loss 2.1571 lm 2.1571 div 0.0000 alpha 0.027 | 0.058s/step 275 samp/s 28453 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 660/2680 loss 1.7506 lm 1.7506 div 0.0000 alpha 0.017 | 0.057s/step 278 samp/s 28606 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 680/2680 loss 3.0923 lm 3.0923 div 0.0000 alpha 0.020 | 0.056s/step 284 samp/s 29287 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 700/2680 loss 1.2214 lm 1.2214 div 0.0000 alpha 0.023 | 0.057s/step 282 samp/s 29094 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 720/2680 loss 1.3253 lm 1.3253 div 0.0000 alpha 0.021 | 0.057s/step 281 samp/s 29036 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 740/2680 loss 1.8812 lm 1.8812 div 0.0000 alpha 0.024 | 0.058s/step 277 samp/s 28489 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 760/2680 loss 1.3162 lm 1.3162 div 0.0000 alpha 0.022 | 0.058s/step 274 samp/s 28436 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 780/2680 loss 2.4294 lm 2.4294 div 0.0000 alpha 0.025 | 0.057s/step 281 samp/s 28959 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 800/2680 loss 1.0976 lm 1.0976 div 0.0000 alpha 0.028 | 0.058s/step 275 samp/s 28405 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 820/2680 loss 1.7264 lm 1.7264 div 0.0000 alpha 0.024 | 0.058s/step 277 samp/s 28470 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 840/2680 loss 1.6515 lm 1.6515 div 0.0000 alpha 0.022 | 0.057s/step 279 samp/s 28774 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 860/2680 loss 3.0400 lm 3.0400 div 0.0000 alpha 0.020 | 0.071s/step 227 samp/s 23405 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 880/2680 loss 1.4101 lm 1.4101 div 0.0000 alpha 0.022 | 0.057s/step 281 samp/s 28851 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 900/2680 loss 1.1815 lm 1.1815 div 0.0000 alpha 0.025 | 0.058s/step 275 samp/s 28352 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 920/2680 loss 1.1209 lm 1.1209 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28509 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 940/2680 loss 1.9255 lm 1.9255 div 0.0000 alpha 0.018 | 0.058s/step 278 samp/s 28596 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 960/2680 loss 0.7807 lm 0.7807 div 0.0000 alpha 0.021 | 0.058s/step 278 samp/s 28685 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 980/2680 loss 2.1896 lm 2.1896 div 0.0000 alpha 0.022 | 0.058s/step 277 samp/s 28431 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1000/2680 loss 1.9185 lm 1.9185 div 0.0000 alpha 0.022 | 0.057s/step 279 samp/s 28732 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1020/2680 loss 2.2208 lm 2.2208 div 0.0000 alpha 0.019 | 0.059s/step 272 samp/s 28312 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1040/2680 loss 1.5661 lm 1.5661 div 0.0000 alpha 0.020 | 0.058s/step 278 samp/s 28691 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1060/2680 loss 1.1208 lm 1.1208 div 0.0000 alpha 0.019 | 0.059s/step 273 samp/s 28294 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1080/2680 loss 2.2235 lm 2.2235 div 0.0000 alpha 0.018 | 0.057s/step 281 samp/s 28840 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1100/2680 loss 1.7830 lm 1.7830 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28556 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1120/2680 loss 0.6606 lm 0.6606 div 0.0000 alpha 0.020 | 0.058s/step 274 samp/s 28366 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1140/2680 loss 2.2955 lm 2.2955 div 0.0000 alpha 0.019 | 0.058s/step 278 samp/s 28596 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1160/2680 loss 2.4679 lm 2.4678 div 0.0000 alpha 0.021 | 0.057s/step 278 samp/s 28702 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1180/2680 loss 1.9353 lm 1.9353 div 0.0000 alpha 0.019 | 0.057s/step 279 samp/s 28747 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1200/2680 loss 1.8966 lm 1.8966 div 0.0000 alpha 0.025 | 0.057s/step 281 samp/s 28959 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1220/2680 loss 1.2792 lm 1.2792 div 0.0000 alpha 0.021 | 0.057s/step 281 samp/s 28748 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1240/2680 loss 1.9059 lm 1.9059 div 0.0000 alpha 0.020 | 0.058s/step 277 samp/s 28508 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1260/2680 loss 1.7218 lm 1.7218 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28540 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1280/2680 loss 2.3440 lm 2.3440 div 0.0000 alpha 0.021 | 0.057s/step 278 samp/s 28727 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1300/2680 loss 1.3822 lm 1.3822 div 0.0000 alpha 0.019 | 0.057s/step 280 samp/s 28805 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1320/2680 loss 1.9447 lm 1.9447 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28614 tok/s data-wait 0% peak 15.2GiB
+ep 0 step 1340/2680 loss 2.2158 lm 2.2158 div 0.0000 alpha 0.020 | 0.057s/step 279 samp/s 28816 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1360/2680 loss 0.7142 lm 0.7142 div 0.0000 alpha 0.021 | 0.058s/step 276 samp/s 28457 tok/s data-wait 2% peak 15.2GiB
+ep 1 step 1380/2680 loss 1.8127 lm 1.8127 div 0.0000 alpha 0.024 | 0.057s/step 279 samp/s 28852 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1400/2680 loss 1.3165 lm 1.3165 div 0.0000 alpha 0.021 | 0.057s/step 281 samp/s 28891 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1420/2680 loss 1.6981 lm 1.6981 div 0.0000 alpha 0.020 | 0.056s/step 283 samp/s 29490 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1440/2680 loss 0.9047 lm 0.9047 div 0.0000 alpha 0.020 | 0.059s/step 272 samp/s 28189 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1460/2680 loss 2.3204 lm 2.3204 div 0.0000 alpha 0.019 | 0.058s/step 277 samp/s 28753 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1480/2680 loss 0.4225 lm 0.4225 div 0.0000 alpha 0.018 | 0.057s/step 279 samp/s 28689 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1500/2680 loss 1.4874 lm 1.4874 div 0.0000 alpha 0.019 | 0.057s/step 281 samp/s 28944 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1520/2680 loss 1.8926 lm 1.8926 div 0.0000 alpha 0.020 | 0.057s/step 279 samp/s 28606 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1540/2680 loss 2.3940 lm 2.3940 div 0.0000 alpha 0.021 | 0.058s/step 276 samp/s 28491 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1560/2680 loss 1.2671 lm 1.2671 div 0.0000 alpha 0.020 | 0.057s/step 280 samp/s 28866 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1580/2680 loss 0.8857 lm 0.8857 div 0.0000 alpha 0.022 | 0.059s/step 269 samp/s 27786 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1600/2680 loss 2.3031 lm 2.3031 div 0.0000 alpha 0.021 | 0.057s/step 280 samp/s 29031 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1620/2680 loss 1.7241 lm 1.7241 div 0.0000 alpha 0.020 | 0.056s/step 283 samp/s 29192 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1640/2680 loss 1.7413 lm 1.7413 div 0.0000 alpha 0.020 | 0.057s/step 280 samp/s 28947 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1660/2680 loss 1.7499 lm 1.7499 div 0.0000 alpha 0.021 | 0.057s/step 283 samp/s 29053 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1680/2680 loss 0.1929 lm 0.1929 div 0.0000 alpha 0.022 | 0.057s/step 280 samp/s 28835 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1700/2680 loss 2.1122 lm 2.1122 div 0.0000 alpha 0.020 | 0.058s/step 277 samp/s 28680 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1720/2680 loss 1.3738 lm 1.3738 div 0.0000 alpha 0.021 | 0.058s/step 275 samp/s 28204 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1740/2680 loss 1.5373 lm 1.5373 div 0.0000 alpha 0.020 | 0.058s/step 278 samp/s 28477 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1760/2680 loss 1.7982 lm 1.7982 div 0.0000 alpha 0.022 | 0.059s/step 273 samp/s 28117 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1780/2680 loss 0.9518 lm 0.9518 div 0.0000 alpha 0.020 | 0.058s/step 275 samp/s 28515 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1800/2680 loss 1.2923 lm 1.2923 div 0.0000 alpha 0.021 | 0.057s/step 280 samp/s 28870 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1820/2680 loss 1.5830 lm 1.5830 div 0.0000 alpha 0.021 | 0.058s/step 275 samp/s 28620 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1840/2680 loss 2.5709 lm 2.5709 div 0.0000 alpha 0.021 | 0.070s/step 229 samp/s 23578 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1860/2680 loss 0.4785 lm 0.4785 div 0.0000 alpha 0.020 | 0.057s/step 282 samp/s 29119 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1880/2680 loss 2.1879 lm 2.1879 div 0.0000 alpha 0.021 | 0.057s/step 279 samp/s 28892 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1900/2680 loss 1.5432 lm 1.5432 div 0.0000 alpha 0.021 | 0.057s/step 280 samp/s 28762 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1920/2680 loss 1.5663 lm 1.5663 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28574 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1940/2680 loss 2.1236 lm 2.1236 div 0.0000 alpha 0.021 | 0.058s/step 275 samp/s 28455 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1960/2680 loss 1.0836 lm 1.0836 div 0.0000 alpha 0.020 | 0.059s/step 272 samp/s 28193 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 1980/2680 loss 2.2063 lm 2.2063 div 0.0000 alpha 0.020 | 0.057s/step 279 samp/s 28610 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2000/2680 loss 1.9891 lm 1.9891 div 0.0000 alpha 0.021 | 0.057s/step 279 samp/s 28817 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2020/2680 loss 0.7132 lm 0.7132 div 0.0000 alpha 0.022 | 0.057s/step 279 samp/s 28561 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2040/2680 loss 2.3230 lm 2.3230 div 0.0000 alpha 0.022 | 0.058s/step 277 samp/s 28639 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2060/2680 loss 1.6462 lm 1.6462 div 0.0000 alpha 0.022 | 0.058s/step 276 samp/s 28602 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2080/2680 loss 0.5645 lm 0.5645 div 0.0000 alpha 0.022 | 0.057s/step 279 samp/s 28499 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2100/2680 loss 1.2302 lm 1.2302 div 0.0000 alpha 0.022 | 0.058s/step 276 samp/s 28432 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2120/2680 loss 1.6999 lm 1.6999 div 0.0000 alpha 0.021 | 0.059s/step 273 samp/s 28225 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2140/2680 loss 1.4368 lm 1.4368 div 0.0000 alpha 0.020 | 0.057s/step 281 samp/s 28759 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2160/2680 loss 2.0722 lm 2.0722 div 0.0000 alpha 0.020 | 0.057s/step 278 samp/s 28593 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2180/2680 loss 0.8852 lm 0.8852 div 0.0000 alpha 0.019 | 0.058s/step 274 samp/s 28130 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2200/2680 loss 1.5159 lm 1.5159 div 0.0000 alpha 0.020 | 0.057s/step 280 samp/s 28920 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2220/2680 loss 1.5796 lm 1.5796 div 0.0000 alpha 0.021 | 0.058s/step 278 samp/s 28609 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2240/2680 loss 1.0868 lm 1.0868 div 0.0000 alpha 0.022 | 0.059s/step 272 samp/s 27979 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2260/2680 loss 1.3755 lm 1.3755 div 0.0000 alpha 0.021 | 0.059s/step 273 samp/s 28018 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2280/2680 loss 2.5232 lm 2.5232 div 0.0000 alpha 0.021 | 0.057s/step 280 samp/s 28842 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2300/2680 loss 1.9290 lm 1.9290 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28639 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2320/2680 loss 2.0320 lm 2.0320 div 0.0000 alpha 0.021 | 0.058s/step 275 samp/s 28248 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2340/2680 loss 1.3637 lm 1.3637 div 0.0000 alpha 0.021 | 0.058s/step 275 samp/s 28406 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2360/2680 loss 2.6759 lm 2.6759 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28550 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2380/2680 loss 2.0821 lm 2.0821 div 0.0000 alpha 0.021 | 0.070s/step 229 samp/s 23546 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2400/2680 loss 1.6053 lm 1.6053 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28494 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2420/2680 loss 1.4047 lm 1.4047 div 0.0000 alpha 0.021 | 0.058s/step 274 samp/s 28294 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2440/2680 loss 1.4250 lm 1.4250 div 0.0000 alpha 0.021 | 0.058s/step 274 samp/s 28317 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2460/2680 loss 1.9617 lm 1.9617 div 0.0000 alpha 0.021 | 0.059s/step 272 samp/s 28187 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2480/2680 loss 1.7982 lm 1.7982 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28673 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2500/2680 loss 2.2840 lm 2.2840 div 0.0000 alpha 0.021 | 0.059s/step 273 samp/s 28049 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2520/2680 loss 1.9826 lm 1.9826 div 0.0000 alpha 0.021 | 0.060s/step 268 samp/s 27774 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2540/2680 loss 2.3058 lm 2.3058 div 0.0000 alpha 0.021 | 0.057s/step 280 samp/s 28777 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2560/2680 loss 2.3499 lm 2.3499 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28592 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2580/2680 loss 1.9975 lm 1.9975 div 0.0000 alpha 0.021 | 0.060s/step 268 samp/s 27679 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2600/2680 loss 2.8798 lm 2.8798 div 0.0000 alpha 0.021 | 0.058s/step 275 samp/s 28330 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2620/2680 loss 1.0300 lm 1.0300 div 0.0000 alpha 0.021 | 0.059s/step 272 samp/s 28210 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2640/2680 loss 0.4443 lm 0.4443 div 0.0000 alpha 0.021 | 0.058s/step 277 samp/s 28524 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2660/2680 loss 2.2095 lm 2.2095 div 0.0000 alpha 0.021 | 0.057s/step 279 samp/s 28715 tok/s data-wait 0% peak 15.2GiB
+ep 1 step 2680/2680 loss 3.0961 lm 3.0961 div 0.0000 alpha 0.021 | 0.058s/step 276 samp/s 28630 tok/s data-wait 0% peak 15.2GiB
+[done] 2680 steps in 209s (logged train windows 208s) | best acc -1.0000 | peak mem 15.2GiB

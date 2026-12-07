@@ -1,0 +1,42 @@
+# Datasets
+/data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# Profiling reports
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+*.sqlite3
+
+# Archives
+*.zip
+*.tar.gz
+
+# Credentials
+.env
+.env.*
+*.pem
+
+# System files
+.DS_Store
+
+
+# Raw profiling traces and request-level outputs
+trace_*.json
+requests_gen_*.jsonl

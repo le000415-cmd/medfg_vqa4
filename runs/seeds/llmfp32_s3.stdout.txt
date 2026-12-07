@@ -1,0 +1,48 @@
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 8754.83it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip2-so400m-patch14-384
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...26}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  80%|███████▉  | 231/290 [00:00<00:00, 2302.39it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2402.40it/s]
+params total 809.2M | trainable 380.9M | image tokens 81
+[cache] 1793 unique images -> 2.80 GiB on cuda in 10.0s
+[dtype] llm params torch.float32 | vision torch.float32
+[speed] cache_vision=True vision_bf16=False splice=scatter compile=True hub_kernels=0
+ep 0 step 20/224 loss 2.0133 lm 2.0133 div 0.0000 alpha 0.107 | 3.032s/step 5 samp/s 542 tok/s data-wait 0% peak 13.3GiB
+ep 0 step 40/224 loss 2.1520 lm 2.1520 div 0.0000 alpha 0.102 | 0.059s/step 273 samp/s 27953 tok/s data-wait 0% peak 14.1GiB
+ep 0 step 60/224 loss 1.6654 lm 1.6654 div 0.0000 alpha 0.101 | 0.057s/step 279 samp/s 28737 tok/s data-wait 0% peak 14.1GiB
+ep 0 step 80/224 loss 1.1677 lm 1.1677 div 0.0000 alpha 0.096 | 0.057s/step 282 samp/s 29021 tok/s data-wait 0% peak 14.1GiB
+ep 0 step 100/224 loss 1.1576 lm 1.1576 div 0.0000 alpha 0.095 | 0.057s/step 283 samp/s 29013 tok/s data-wait 0% peak 14.1GiB
+ep 1 step 120/224 loss 0.8218 lm 0.8218 div 0.0000 alpha 0.094 | 0.057s/step 282 samp/s 29106 tok/s data-wait 2% peak 14.1GiB
+ep 1 step 140/224 loss 0.6075 lm 0.6075 div 0.0000 alpha 0.091 | 0.057s/step 283 samp/s 29078 tok/s data-wait 0% peak 14.1GiB
+ep 1 step 160/224 loss 1.0111 lm 1.0111 div 0.0000 alpha 0.089 | 0.057s/step 283 samp/s 29022 tok/s data-wait 0% peak 14.1GiB
+ep 1 step 180/224 loss 0.3284 lm 0.3284 div 0.0000 alpha 0.089 | 0.057s/step 281 samp/s 28803 tok/s data-wait 0% peak 14.1GiB
+ep 1 step 200/224 loss 0.6309 lm 0.6309 div 0.0000 alpha 0.090 | 0.057s/step 283 samp/s 29040 tok/s data-wait 0% peak 14.1GiB
+ep 1 step 220/224 loss 0.9815 lm 0.9815 div 0.0000 alpha 0.090 | 0.057s/step 283 samp/s 29026 tok/s data-wait 0% peak 14.1GiB
+[done] 224 steps in 74s (logged train windows 72s) | best acc -1.0000 | peak mem 14.1GiB

@@ -1,0 +1,229 @@
+{
+  "per_ckpt": [
+    {
+      "ckpt": "runs/seeds/ng_fmffix_s0/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.06711101531982422,
+        "rel_change_out": 0.31597915291786194,
+        "rel_change_low": 0.29968151450157166,
+        "retrieval_entropy": 0.9567158818244934,
+        "top1_weight": 0.23976224660873413,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.12135317176580429,
+        "topk_cos_spread": 0.07839106768369675,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.003439404768869281,
+        "temperature": 0.0728028416633606,
+        "topk": 8,
+        "memory_size": 64,
+        "retrieved_norm_ratio": 0.40396004915237427
+      }
+    },
+    {
+      "ckpt": "runs/seeds/ng_fmffix_s1/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.07121599465608597,
+        "rel_change_out": 0.2895193099975586,
+        "rel_change_low": 0.30642420053482056,
+        "retrieval_entropy": 0.9538314938545227,
+        "top1_weight": 0.24404437839984894,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.09912130981683731,
+        "topk_cos_spread": 0.0777042806148529,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0029579082038253546,
+        "temperature": 0.07128654420375824,
+        "topk": 8,
+        "memory_size": 64,
+        "retrieved_norm_ratio": 0.4059644937515259
+      }
+    },
+    {
+      "ckpt": "runs/seeds/ng_fmffix_s2/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.06300104409456253,
+        "rel_change_out": 0.29710865020751953,
+        "rel_change_low": 0.3042438328266144,
+        "retrieval_entropy": 0.9669532775878906,
+        "top1_weight": 0.22102311253547668,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.09755605459213257,
+        "topk_cos_spread": 0.07042810320854187,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0026851529255509377,
+        "temperature": 0.07344827055931091,
+        "topk": 8,
+        "memory_size": 64,
+        "retrieved_norm_ratio": 0.39229822158813477
+      }
+    },
+    {
+      "ckpt": "runs/seeds/ng_fmffix_s3/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.07548484951257706,
+        "rel_change_out": 0.325069397687912,
+        "rel_change_low": 0.3033255934715271,
+        "retrieval_entropy": 0.973746657371521,
+        "top1_weight": 0.20981943607330322,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.09682092815637589,
+        "topk_cos_spread": 0.061768047511577606,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.00459712091833353,
+        "temperature": 0.0723610669374466,
+        "topk": 8,
+        "memory_size": 64,
+        "retrieved_norm_ratio": 0.3906381130218506
+      }
+    },
+    {
+      "ckpt": "runs/seeds/ng_fmffix_s4/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.0696101114153862,
+        "rel_change_out": 0.2951141595840454,
+        "rel_change_low": 0.3024551272392273,
+        "retrieval_entropy": 0.947418749332428,
+        "top1_weight": 0.24837104976177216,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.11865487694740295,
+        "topk_cos_spread": 0.08719053864479065,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0029718857258558273,
+        "temperature": 0.07196561992168427,
+        "topk": 8,
+        "memory_size": 64,
+        "retrieved_norm_ratio": 0.41817739605903625
+      }
+    },
+    {
+      "ckpt": "runs/seeds/ng_fmffix_s5/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.07056763768196106,
+        "rel_change_out": 0.32286587357521057,
+        "rel_change_low": 0.3046809732913971,
+        "retrieval_entropy": 0.9690326452255249,
+        "top1_weight": 0.2170550376176834,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.09586606174707413,
+        "topk_cos_spread": 0.06913911551237106,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0030276142060756683,
+        "temperature": 0.07354635000228882,
+        "topk": 8,
+        "memory_size": 64,
+        "retrieved_norm_ratio": 0.3934645652770996
+      }
+    },
+    {
+      "ckpt": "runs/seeds/ng_fmffix_s6/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.07543011754751205,
+        "rel_change_out": 0.2953360080718994,
+        "rel_change_low": 0.3045641779899597,
+        "retrieval_entropy": 0.9667561650276184,
+        "top1_weight": 0.22332845628261566,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.09746817499399185,
+        "topk_cos_spread": 0.06941358000040054,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0034541618078947067,
+        "temperature": 0.07256794720888138,
+        "topk": 8,
+        "memory_size": 64,
+        "retrieved_norm_ratio": 0.39432427287101746
+      }
+    },
+    {
+      "ckpt": "runs/seeds/ng_fmffix_s7/last.pt",
+      "llm_weights_dtype_in_ckpt": "torch.bfloat16",
+      "fmf": {
+        "alpha": 0.060457248240709305,
+        "rel_change_out": 0.25593823194503784,
+        "rel_change_low": 0.30686265230178833,
+        "retrieval_entropy": 0.9667404294013977,
+        "top1_weight": 0.22249560058116913,
+        "uniform_weight": 0.125,
+        "top1_cos": 0.09083211421966553,
+        "topk_cos_spread": 0.06980226188898087,
+        "memory_used": 1.0,
+        "memory_offdiag_cos": 0.0028436915017664433,
+        "temperature": 0.07295522093772888,
+        "topk": 8,
+        "memory_size": 64,
+        "retrieved_norm_ratio": 0.3976473808288574
+      }
+    }
+  ],
+  "summary": {
+    "n_ckpts": 8,
+    "llm_dtypes": [
+      "torch.bfloat16"
+    ],
+    "fmf": {
+      "alpha": [
+        0.0691097523085773,
+        0.005044526974563194
+      ],
+      "rel_change_out": [
+        0.29961634799838066,
+        0.020948589212201267
+      ],
+      "rel_change_low": [
+        0.30402975901961327,
+        0.002132975929541217
+      ],
+      "retrieval_entropy": [
+        0.9626494124531746,
+        0.008373732516861623
+      ],
+      "top1_weight": [
+        0.22823741473257542,
+        0.013045234112876137
+      ],
+      "uniform_weight": [
+        0.125,
+        0.0
+      ],
+      "top1_cos": [
+        0.10220908652991056,
+        0.01054349946894108
+      ],
+      "topk_cos_spread": [
+        0.07297962438315153,
+        0.0072743359563930046
+      ],
+      "memory_used": [
+        1.0,
+        0.0
+      ],
+      "memory_offdiag_cos": [
+        0.0032471175072714686,
+        0.0005688237787570389
+      ],
+      "temperature": [
+        0.07261673267930746,
+        0.0007040906072207365
+      ],
+      "topk": [
+        8,
+        0.0
+      ],
+      "memory_size": [
+        64,
+        0.0
+      ],
+      "retrieved_norm_ratio": [
+        0.39955931156873703,
+        0.008714529340863676
+      ]
+    },
+    "gaca": {}
+  }
+}

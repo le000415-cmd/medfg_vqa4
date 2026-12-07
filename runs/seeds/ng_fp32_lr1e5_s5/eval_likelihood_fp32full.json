@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.6363636363636364,
+  "n": 451,
+  "groups": {
+    "closed": 0.6175298804780877,
+    "open": 0.66
+  },
+  "eval_seconds": 10.792425870895386,
+  "mode": "likelihood",
+  "fp32": true,
+  "image_mode": "real",
+  "ckpt": "runs/seeds/ng_fp32_lr1e5_s5/last.pt",
+  "llm_dtype_scored": "torch.float32"
+}

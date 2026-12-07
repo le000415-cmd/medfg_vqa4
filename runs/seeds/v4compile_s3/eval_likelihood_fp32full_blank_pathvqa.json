@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.469,
+  "n": 1000,
+  "groups": {
+    "closed": 0.48514851485148514,
+    "open": 0.45252525252525255
+  },
+  "eval_seconds": 31.402888298034668,
+  "mode": "likelihood",
+  "fp32": true,
+  "image_mode": "blank",
+  "ckpt": "runs/seeds/v4compile_s3/last.pt",
+  "llm_dtype_scored": "torch.float32"
+}
