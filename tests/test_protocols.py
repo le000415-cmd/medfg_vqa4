@@ -57,3 +57,12 @@ def test_clinfusion_open_judge():
     c = FakeClient(["I think it's fine"])
     r = CF.judge_open(c, "q", "a", "b")
     assert r["accuracy"] == 0.0 and "judge_error" in r
+
+
+def test_audit_mc_shortcuts():
+    import audit_mc as A
+    rows = [{"question": "how many lesions are seen?", "options": ["horsehoe kidney", "2", "gi", "pons"], "answer_idx": 1},
+            {"question": "what organ is shown?", "options": ["liver", "epstein", "lsd", "preservative"], "answer_idx": 0}]
+    r = A.audit(rows, ["liver", "liver", "2", "pons"])
+    assert r["type_unique"] == (1, 2) and r["question_type"] == (1, 1) and r["answer_prior"] == (2, 2)
+    assert A.answer_type("3 cm") == "number" and A.answer_type("left") == "side" and A.answer_type("ct") == "modality"
