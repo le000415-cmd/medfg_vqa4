@@ -144,3 +144,6 @@ python evaluate_protocols.py judge --protocol clinfusion --gen runs/x/vqa_rad_cl
 python evaluate_protocols.py report runs/x/*_eval.jsonl
 ```
 Outputs: `*_gen.jsonl` (item + `response`), `*_eval.jsonl` (+ `score`, and `eval_details` for ClinFusion). A judge call that fails 3 times is stored with `score: null` and counted as 0 in the report.
+
+## Audit of the multiple-choice distractors
+See [docs/mc_distractor_audit.md](docs/mc_distractor_audit.md) and `audit_mc.py`: on PathVQA, picking the option that is the most frequent training answer scores 64% on open questions (chance 25%) without the image or the question.

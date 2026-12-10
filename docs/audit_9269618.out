@@ -1,0 +1,50 @@
+### B) repo builder: scripts/prepare_hf_vqa.py (unmodified)
+train 1793 questions, 313 distinct images
+test 451 questions, 203 distinct images
+test_mc 451
+train_mixed 3586
+train 19654 questions, 2599 distinct images
+test 6719 questions, 858 distinct images
+test_mc 6719
+train_mixed 39308
+### B) VQA-RAD, repo files
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+== open: 200 MC questions, chance 25%
+   type_unique     26.0%  (52/200)
+   question_type   70.2%  (33/47)
+   word_overlap    20.0%  (40/200)
+   answer_prior    32.0%  (64/200)
+   blind_lm        28.5%  (57/200, HuggingFaceTB/SmolLM2-360M-Instruct, no image)
+== closed: 251 MC questions, chance 50%
+   blind_lm        53.8%  (135/251, HuggingFaceTB/SmolLM2-360M-Instruct, no image)
+### B) PathVQA, repo files
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+== open: 3357 MC questions, chance 25%
+   type_unique      1.2%  (39/3357)
+   word_overlap     3.2%  (107/3357)
+   answer_prior    64.0%  (2148/3357)
+   question_type   37.5%  (15/40)
+   blind_lm        24.0%  (144/600, HuggingFaceTB/SmolLM2-360M-Instruct, no image)
+== closed: 3362 MC questions, chance 50%
+   blind_lm        36.3%  (218/600, HuggingFaceTB/SmolLM2-360M-Instruct, no image)
+### A) VQA-RAD, our files
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+== open: 200 MC questions, chance 25%
+   type_unique     26.0%  (52/200)
+   question_type   70.2%  (33/47)
+   word_overlap    20.0%  (40/200)
+   answer_prior    32.0%  (64/200)
+   blind_lm        28.5%  (57/200, HuggingFaceTB/SmolLM2-360M-Instruct, no image)
+== closed: 251 MC questions, chance 50%
+   blind_lm        53.8%  (135/251, HuggingFaceTB/SmolLM2-360M-Instruct, no image)
+### A) PathVQA, our files
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+== open: 3357 MC questions, chance 25%
+   type_unique      1.2%  (39/3357)
+   word_overlap     3.2%  (107/3357)
+   answer_prior    64.0%  (2148/3357)
+   question_type   37.5%  (15/40)
+   blind_lm        24.0%  (144/600, HuggingFaceTB/SmolLM2-360M-Instruct, no image)
+== closed: 3362 MC questions, chance 50%
+   blind_lm        36.3%  (218/600, HuggingFaceTB/SmolLM2-360M-Instruct, no image)
+AUDIT_DONE
